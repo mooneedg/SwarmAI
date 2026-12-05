@@ -2,7 +2,10 @@
 
 Local multi-robot simulation and research dashboard. Python owns a fixed-step 2D ground-plane world; React and Three.js show it in 3D. Robots can sense nearby geometry, exchange range-limited messages, plan local routes, and complete missions. Headless workers run training and paired experiments without rendering. No external API, cloud service, dataset, or physical robot is required at runtime.
 
-**[Watch the 17-second demonstration](assets/videos/swarm-demo.mp4)** · MP4, H.264
+## SwarmAI Demonstration
+
+https://github.com/user-attachments/assets/b625e440-d0c4-43e1-9fa9-4710905443d1
+
 
 **Status:** MIT-licensed research prototype. Classical mission control is the default. Trained PPO policies did not generalize in the recorded held-out tests.
 
