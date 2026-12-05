@@ -1,0 +1,46 @@
+# Local Python and JavaScript environments
+.venv/
+venv/
+env/
+.release-verify*/
+**/__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage*
+htmlcov/
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+
+# Local simulator data, training runs, and large generated models
+.runtime/
+runs/
+*.pt
+*.pth
+*.ckpt
+*.onnx
+*.log
+frontend/performance-results.json
+
+# Credentials and machine-specific state
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+**/credentials.json
+**/secrets.json
+**/secret-*.json
+**/service-account*.json
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.tmp

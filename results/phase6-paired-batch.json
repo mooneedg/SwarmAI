@@ -1,0 +1,546 @@
+{
+  "status": "completed",
+  "completed": 6,
+  "total": 6,
+  "elapsed_seconds": 5.904490499997337,
+  "config": {
+    "algorithms": [
+      "independent",
+      "classical",
+      "ppo"
+    ],
+    "seeds": [
+      900001,
+      900002
+    ],
+    "steps": 1200,
+    "config": {
+      "robot_count": 3,
+      "width": 12,
+      "depth": 12,
+      "layout": "random",
+      "mission": "destination",
+      "task_count": 3,
+      "obstacle_count": 2,
+      "sensor_range": 4,
+      "communication_range": 8
+    },
+    "checkpoint": "train-phase41-180/checkpoints/latest.pt",
+    "python": "3.13.9",
+    "numpy": "2.2.6",
+    "software_version": "SwarmAI 0.6.0",
+    "torch": "2.15.0+cpu"
+  },
+  "cases": [
+    {
+      "algorithm": "independent",
+      "seed": 900001,
+      "success": false,
+      "status": "unfinished",
+      "steps": 1200,
+      "completion_time": null,
+      "task_completion": 0.6666666666666666,
+      "collisions": 1,
+      "deadlocks": 0,
+      "travel_distance": 48.15550491193383,
+      "throughput": 0.1,
+      "communication_bytes": 53288,
+      "recovery_time": null,
+      "configuration": {
+        "robot_count": 3,
+        "seed": 900001,
+        "width": 12,
+        "depth": 12,
+        "layout": "random",
+        "sensor_range": 4,
+        "communication_range": 8,
+        "mode": "mission",
+        "separation_weight": 1.5,
+        "alignment_weight": 1.0,
+        "cohesion_weight": 0.5,
+        "mission": "destination",
+        "task_count": 3,
+        "obstacle_count": 2,
+        "formation": "line",
+        "formation_spacing": 1.4,
+        "objective_x": null,
+        "objective_z": null,
+        "dynamic_count": 0,
+        "dynamic_pattern": "linear_x",
+        "dynamic_speed": 0.4,
+        "dynamic_amplitude": 1.5,
+        "failure_after": 0,
+        "failure_robot": 0,
+        "packet_loss": 0,
+        "blackout_period": 0,
+        "blackout_duration": 0,
+        "coverage_goal": 0.9
+      }
+    },
+    {
+      "algorithm": "classical",
+      "seed": 900001,
+      "success": true,
+      "status": "success",
+      "steps": 1018,
+      "completion_time": 16.966666666666665,
+      "task_completion": 1.0,
+      "collisions": 0,
+      "deadlocks": 0,
+      "travel_distance": 32.21480254374238,
+      "throughput": 0.17681728880157171,
+      "communication_bytes": 49928,
+      "recovery_time": null,
+      "configuration": {
+        "robot_count": 3,
+        "seed": 900001,
+        "width": 12,
+        "depth": 12,
+        "layout": "random",
+        "sensor_range": 4,
+        "communication_range": 8,
+        "mode": "mission",
+        "separation_weight": 1.5,
+        "alignment_weight": 1.0,
+        "cohesion_weight": 0.5,
+        "mission": "destination",
+        "task_count": 3,
+        "obstacle_count": 2,
+        "formation": "line",
+        "formation_spacing": 1.4,
+        "objective_x": null,
+        "objective_z": null,
+        "dynamic_count": 0,
+        "dynamic_pattern": "linear_x",
+        "dynamic_speed": 0.4,
+        "dynamic_amplitude": 1.5,
+        "failure_after": 0,
+        "failure_robot": 0,
+        "packet_loss": 0,
+        "blackout_period": 0,
+        "blackout_duration": 0,
+        "coverage_goal": 0.9
+      }
+    },
+    {
+      "algorithm": "ppo",
+      "seed": 900001,
+      "success": false,
+      "status": "unfinished",
+      "steps": 1200,
+      "completion_time": null,
+      "task_completion": 0.0,
+      "collisions": 1,
+      "deadlocks": 5,
+      "travel_distance": 51.05999999999897,
+      "throughput": 0.0,
+      "communication_bytes": 58568,
+      "recovery_time": null,
+      "configuration": {
+        "robot_count": 3,
+        "seed": 900001,
+        "width": 12,
+        "depth": 12,
+        "layout": "random",
+        "sensor_range": 4,
+        "communication_range": 8,
+        "mode": "mission",
+        "separation_weight": 1.5,
+        "alignment_weight": 1.0,
+        "cohesion_weight": 0.5,
+        "mission": "destination",
+        "task_count": 3,
+        "obstacle_count": 2,
+        "formation": "line",
+        "formation_spacing": 1.4,
+        "objective_x": null,
+        "objective_z": null,
+        "dynamic_count": 0,
+        "dynamic_pattern": "linear_x",
+        "dynamic_speed": 0.4,
+        "dynamic_amplitude": 1.5,
+        "failure_after": 0,
+        "failure_robot": 0,
+        "packet_loss": 0,
+        "blackout_period": 0,
+        "blackout_duration": 0,
+        "coverage_goal": 0.9
+      }
+    },
+    {
+      "algorithm": "independent",
+      "seed": 900002,
+      "success": true,
+      "status": "success",
+      "steps": 639,
+      "completion_time": 10.65,
+      "task_completion": 1.0,
+      "collisions": 0,
+      "deadlocks": 0,
+      "travel_distance": 36.88482263342243,
+      "throughput": 0.28169014084507044,
+      "communication_bytes": 27131,
+      "recovery_time": null,
+      "configuration": {
+        "robot_count": 3,
+        "seed": 900002,
+        "width": 12,
+        "depth": 12,
+        "layout": "random",
+        "sensor_range": 4,
+        "communication_range": 8,
+        "mode": "mission",
+        "separation_weight": 1.5,
+        "alignment_weight": 1.0,
+        "cohesion_weight": 0.5,
+        "mission": "destination",
+        "task_count": 3,
+        "obstacle_count": 2,
+        "formation": "line",
+        "formation_spacing": 1.4,
+        "objective_x": null,
+        "objective_z": null,
+        "dynamic_count": 0,
+        "dynamic_pattern": "linear_x",
+        "dynamic_speed": 0.4,
+        "dynamic_amplitude": 1.5,
+        "failure_after": 0,
+        "failure_robot": 0,
+        "packet_loss": 0,
+        "blackout_period": 0,
+        "blackout_duration": 0,
+        "coverage_goal": 0.9
+      }
+    },
+    {
+      "algorithm": "classical",
+      "seed": 900002,
+      "success": false,
+      "status": "unfinished",
+      "steps": 1200,
+      "completion_time": null,
+      "task_completion": 0.6666666666666666,
+      "collisions": 0,
+      "deadlocks": 0,
+      "travel_distance": 37.90617272215014,
+      "throughput": 0.1,
+      "communication_bytes": 46235,
+      "recovery_time": null,
+      "configuration": {
+        "robot_count": 3,
+        "seed": 900002,
+        "width": 12,
+        "depth": 12,
+        "layout": "random",
+        "sensor_range": 4,
+        "communication_range": 8,
+        "mode": "mission",
+        "separation_weight": 1.5,
+        "alignment_weight": 1.0,
+        "cohesion_weight": 0.5,
+        "mission": "destination",
+        "task_count": 3,
+        "obstacle_count": 2,
+        "formation": "line",
+        "formation_spacing": 1.4,
+        "objective_x": null,
+        "objective_z": null,
+        "dynamic_count": 0,
+        "dynamic_pattern": "linear_x",
+        "dynamic_speed": 0.4,
+        "dynamic_amplitude": 1.5,
+        "failure_after": 0,
+        "failure_robot": 0,
+        "packet_loss": 0,
+        "blackout_period": 0,
+        "blackout_duration": 0,
+        "coverage_goal": 0.9
+      }
+    },
+    {
+      "algorithm": "ppo",
+      "seed": 900002,
+      "success": false,
+      "status": "unfinished",
+      "steps": 1200,
+      "completion_time": null,
+      "task_completion": 0.0,
+      "collisions": 0,
+      "deadlocks": 0,
+      "travel_distance": 72.00000000000087,
+      "throughput": 0.0,
+      "communication_bytes": 25897,
+      "recovery_time": null,
+      "configuration": {
+        "robot_count": 3,
+        "seed": 900002,
+        "width": 12,
+        "depth": 12,
+        "layout": "random",
+        "sensor_range": 4,
+        "communication_range": 8,
+        "mode": "mission",
+        "separation_weight": 1.5,
+        "alignment_weight": 1.0,
+        "cohesion_weight": 0.5,
+        "mission": "destination",
+        "task_count": 3,
+        "obstacle_count": 2,
+        "formation": "line",
+        "formation_spacing": 1.4,
+        "objective_x": null,
+        "objective_z": null,
+        "dynamic_count": 0,
+        "dynamic_pattern": "linear_x",
+        "dynamic_speed": 0.4,
+        "dynamic_amplitude": 1.5,
+        "failure_after": 0,
+        "failure_robot": 0,
+        "packet_loss": 0,
+        "blackout_period": 0,
+        "blackout_duration": 0,
+        "coverage_goal": 0.9
+      }
+    }
+  ],
+  "summary": {
+    "classical": {
+      "cases": 2,
+      "successes": 1,
+      "success": {
+        "n": 2,
+        "mean": 0.5,
+        "std": 0.7071067811865476,
+        "ci95": [
+          -0.47999999999999987,
+          1.48
+        ]
+      },
+      "collisions": {
+        "n": 2,
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "deadlocks": {
+        "n": 2,
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "completion_time": {
+        "n": 1,
+        "mean": 16.966666666666665,
+        "std": 0.0,
+        "ci95": null
+      },
+      "travel_distance": {
+        "n": 2,
+        "mean": 35.06048763294626,
+        "std": 4.024406447395017,
+        "ci95": [
+          29.48294485810666,
+          40.63803040778586
+        ]
+      },
+      "throughput": {
+        "n": 2,
+        "mean": 0.13840864440078587,
+        "std": 0.0543180258239568,
+        "ci95": [
+          0.0631277013752456,
+          0.21368958742632616
+        ]
+      },
+      "communication_bytes": {
+        "n": 2,
+        "mean": 48081.5,
+        "std": 2611.34534292192,
+        "ci95": [
+          44462.36,
+          51700.64
+        ]
+      },
+      "recovery_time": {
+        "n": 0,
+        "mean": null,
+        "std": null,
+        "ci95": null
+      },
+      "task_completion": {
+        "n": 2,
+        "mean": 0.8333333333333333,
+        "std": 0.23570226039551587,
+        "ci95": [
+          0.5066666666666666,
+          1.16
+        ]
+      }
+    },
+    "independent": {
+      "cases": 2,
+      "successes": 1,
+      "success": {
+        "n": 2,
+        "mean": 0.5,
+        "std": 0.7071067811865476,
+        "ci95": [
+          -0.47999999999999987,
+          1.48
+        ]
+      },
+      "collisions": {
+        "n": 2,
+        "mean": 0.5,
+        "std": 0.7071067811865476,
+        "ci95": [
+          -0.47999999999999987,
+          1.48
+        ]
+      },
+      "deadlocks": {
+        "n": 2,
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "completion_time": {
+        "n": 1,
+        "mean": 10.65,
+        "std": 0.0,
+        "ci95": null
+      },
+      "travel_distance": {
+        "n": 2,
+        "mean": 42.52016377267813,
+        "std": 7.96957586773446,
+        "ci95": [
+          31.474895139736958,
+          53.565432405619305
+        ]
+      },
+      "throughput": {
+        "n": 2,
+        "mean": 0.19084507042253523,
+        "std": 0.12847433066628822,
+        "ci95": [
+          0.012788732394366231,
+          0.36890140845070424
+        ]
+      },
+      "communication_bytes": {
+        "n": 2,
+        "mean": 40209.5,
+        "std": 18495.792075496523,
+        "ci95": [
+          14575.640000000003,
+          65843.36
+        ]
+      },
+      "recovery_time": {
+        "n": 0,
+        "mean": null,
+        "std": null,
+        "ci95": null
+      },
+      "task_completion": {
+        "n": 2,
+        "mean": 0.8333333333333333,
+        "std": 0.23570226039551587,
+        "ci95": [
+          0.5066666666666666,
+          1.16
+        ]
+      }
+    },
+    "ppo": {
+      "cases": 2,
+      "successes": 0,
+      "success": {
+        "n": 2,
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "collisions": {
+        "n": 2,
+        "mean": 0.5,
+        "std": 0.7071067811865476,
+        "ci95": [
+          -0.47999999999999987,
+          1.48
+        ]
+      },
+      "deadlocks": {
+        "n": 2,
+        "mean": 2.5,
+        "std": 3.5355339059327378,
+        "ci95": [
+          -2.4000000000000004,
+          7.4
+        ]
+      },
+      "completion_time": {
+        "n": 0,
+        "mean": null,
+        "std": null,
+        "ci95": null
+      },
+      "travel_distance": {
+        "n": 2,
+        "mean": 61.529999999999916,
+        "std": 14.806815998047645,
+        "ci95": [
+          41.00879999999806,
+          82.05120000000177
+        ]
+      },
+      "throughput": {
+        "n": 2,
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      },
+      "communication_bytes": {
+        "n": 2,
+        "mean": 42232.5,
+        "std": 23101.885648145693,
+        "ci95": [
+          10214.920000000006,
+          74250.07999999999
+        ]
+      },
+      "recovery_time": {
+        "n": 0,
+        "mean": null,
+        "std": null,
+        "ci95": null
+      },
+      "task_completion": {
+        "n": 2,
+        "mean": 0.0,
+        "std": 0.0,
+        "ci95": [
+          0.0,
+          0.0
+        ]
+      }
+    }
+  },
+  "error": null
+}

@@ -1,0 +1,16 @@
+{
+  "date": "2026-12-03",
+  "scope": "Browser render replay only; live simulation was not reset or modified",
+  "fixture": "80 robots, seed 42, locally generated 101-sample trajectories, 20 Hz replay",
+  "browserViewport": "1200x800",
+  "canvasViewport": "1200x688",
+  "devicePixelRatio": 1,
+  "warmupSeconds": 2,
+  "measurementSeconds": 8,
+  "baseline-all": {"fps":60.02296096637394,"p95FrameMs":23.300000000745058,"renderCpuMs":4.930769230806407,"averageDrawCalls":646.6673596673596,"geometries":567,"triangles":77332,"frames":481,"durationSeconds":8.013599999997766},
+  "baseline-off": {"fps":60.046938979338044,"p95FrameMs":24.099999997764826,"renderCpuMs":5.000207900288447,"averageDrawCalls":645.6673596673596,"geometries":566,"triangles":77332,"frames":481,"durationSeconds":8.01039999999851},
+  "optimized-all": {"fps":60.00274440826258,"p95FrameMs":17.099999997764826,"renderCpuMs":0.47193347191023727,"averageDrawCalls":13.98960498960499,"geometries":14,"triangles":29812,"frames":481,"durationSeconds":8.016300000000745,"visibleLinks":3160},
+  "optimized-off": {"fps":59.99226710902686,"p95FrameMs":19.100000001490116,"renderCpuMs":0.32910602918502696,"averageDrawCalls":12.987525987525988,"geometries":13,"triangles":29812,"frames":481,"durationSeconds":8.017699999999255,"visibleLinks":0},
+  "optimized-selected": {"fps":59.999250009363706,"p95FrameMs":17.099999997764826,"renderCpuMs":0.4466666665238639,"averageDrawCalls":14.989583333333334,"geometries":15,"triangles":29876,"frames":480,"durationSeconds":8.00010000000149,"visibleLinks":79},
+  "optimized-nearby": {"fps":60.0004989646372,"p95FrameMs":17.099999997764826,"renderCpuMs":0.4247401247494186,"averageDrawCalls":13.987525987525988,"geometries":14,"triangles":29812,"frames":481,"durationSeconds":8.01660000000149,"visibleLinks":40}
+}

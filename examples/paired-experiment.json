@@ -1,0 +1,16 @@
+{
+  "algorithms": ["independent", "classical"],
+  "seeds": [900001, 900002],
+  "steps": 1200,
+  "config": {
+    "robot_count": 3,
+    "width": 12,
+    "depth": 12,
+    "layout": "random",
+    "mission": "destination",
+    "task_count": 3,
+    "obstacle_count": 2,
+    "sensor_range": 4,
+    "communication_range": 8
+  }
+}

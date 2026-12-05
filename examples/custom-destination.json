@@ -1,0 +1,16 @@
+{
+  "robot_count": 2,
+  "seed": 17,
+  "width": 12,
+  "depth": 12,
+  "layout": "custom",
+  "sensor_range": 4,
+  "communication_range": 8,
+  "mode": "mission",
+  "mission": "destination",
+  "task_count": 1,
+  "obstacle_count": 0,
+  "custom_obstacles": [{"x": 5, "z": 5, "width": 1, "depth": 2, "rotation": 0}],
+  "custom_spawns": [[2, 2], [2, 4]],
+  "custom_targets": [[10, 10]]
+}

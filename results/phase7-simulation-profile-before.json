@@ -1,0 +1,63 @@
+{
+  "steps": 300,
+  "cpu_seconds": 48.015625,
+  "wall_seconds": 48.617154599996866,
+  "sim_steps_per_cpu_second": 6.247966156849984,
+  "python_peak_bytes": 3007823,
+  "python_current_bytes": 2967038,
+  "collisions": {
+    "robot": 0,
+    "obstacle": 0,
+    "boundary": 0
+  },
+  "hotspots": [
+    [
+      "step",
+      48.4877321
+    ],
+    [
+      "prepare_step",
+      34.0550031
+    ],
+    [
+      "prepare",
+      33.542168000000004
+    ],
+    [
+      "reveal",
+      17.572762
+    ],
+    [
+      "closest",
+      16.009587800000002
+    ],
+    [
+      "occupancy",
+      15.8590745
+    ],
+    [
+      "<built-in method math.dist>",
+      10.4027229
+    ],
+    [
+      "observation",
+      7.6175633000000005
+    ],
+    [
+      "observe",
+      7.600453900000001
+    ],
+    [
+      "clip",
+      4.2248996000000005
+    ],
+    [
+      "norm",
+      4.1110381
+    ],
+    [
+      "_disc_box",
+      3.2350499000000004
+    ]
+  ]
+}

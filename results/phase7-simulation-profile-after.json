@@ -1,0 +1,63 @@
+{
+  "steps": 300,
+  "cpu_seconds": 21.296875,
+  "wall_seconds": 21.49230769999849,
+  "sim_steps_per_cpu_second": 14.086573734409392,
+  "python_peak_bytes": 3090623,
+  "python_current_bytes": 3055195,
+  "collisions": {
+    "robot": 0,
+    "obstacle": 0,
+    "boundary": 0
+  },
+  "hotspots": [
+    [
+      "step",
+      21.4121829
+    ],
+    [
+      "prepare_step",
+      13.675718600000002
+    ],
+    [
+      "prepare",
+      13.284012
+    ],
+    [
+      "reveal",
+      13.178403600000001
+    ],
+    [
+      "<built-in method math.dist>",
+      6.5101383
+    ],
+    [
+      "observation",
+      4.664516300000001
+    ],
+    [
+      "observe",
+      4.6538792
+    ],
+    [
+      "norm",
+      2.5061486
+    ],
+    [
+      "commands",
+      2.3517253
+    ],
+    [
+      "command",
+      2.2436445000000003
+    ],
+    [
+      "<method 'add' of 'set' objects>",
+      1.0675303
+    ],
+    [
+      "<method 'discard' of 'set' objects>",
+      0.8221861
+    ]
+  ]
+}
